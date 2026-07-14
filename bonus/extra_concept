@@ -1,0 +1,17 @@
+r - Read - opens for reading. Raises error if the file doesnt exist.
+w - Write - owerwrites the file if exist, creates new one if doesnt.
+        Creating brand new files and wiping exisitng data.
+a - Append - moves cursor to the end. keeps old data and adds new data to the bottom. writing to a continous file.
+r+ - Read + Write - opens for both, does not erase the file, cursor starts at the beginning.
+        updating specific bytes using seek()
+w+ - Write + Read - owerwrites the file completely, but lets you read it back after writing.
+        Testing file generation scripts.
+a+ - Append + Read - moves cursor to the end for writing, but lets you seek(0) to read it.
+        read and extend historical data.
+x - Exclusive - creates a new file, raises FileExistsError if it already exists.
+        safely saving a file without accidentaly deleting an old important file.
+
+Binary mode -         
+rb: Reading an image or video file to process it or send it over a network.
+wb: Downloading a PDF or file from the internet and saving it to your hard drive.
+ab: Appending raw data chunks to an incomplete download file.
