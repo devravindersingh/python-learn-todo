@@ -1,2 +1,12 @@
 /.venv/
 .idea
+
+# macOS system files
+.DS_Store
+**/.DS_Store
+
+# Python bytecode and caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
