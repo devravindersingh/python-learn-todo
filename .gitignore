@@ -10,3 +10,9 @@ __pycache__/
 *.pyc
 *.pyo
 *.pyd
+
+#executables
+todo.app
+
+#extra_resources
+*.zip
