@@ -12,9 +12,12 @@ st.title("To-Do App")
 st.subheader("This is my todo app")
 st.write("This app is to increase your productivity.")
 
-for todo in todos:
-    st.checkbox(todo)
+for index, todo in enumerate(todos):
+    checkbox = st.checkbox(todo, key=todo)
+    if checkbox:
+        todos.pop(index)
+        f.write_todos(todos)
+        del st.session_state[todo]
+        st.rerun()
 
 st.text_input(label="Add new todo", placeholder="Add new todo...", on_change=add_todo, key="new_todo")
-
-st.session_state
